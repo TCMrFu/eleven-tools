@@ -47,3 +47,31 @@ terminal-card videos only warn on low motion but still hard-fail on
 2s of dead screen.
 
 MIT License (video-qc keeps upstream MIT).
+
+## 中文说明
+
+AI 内容产线里的小工具，每个都能单独跑。
+
+- **douyin-collector**：无 cookie、无登录采集抖音分享页公开
+  元数据（数据、时长、音乐、封面），可选下载原片与封面作
+  内部学习素材，限速。只作研究素材，不转载他人视频。
+- **terminal-recorder**：把真实终端命令录成带打字效果的 mp4，
+  输出实时捕获，邮箱样式字符串自动打码。需要 Pillow + ffmpeg。
+- **video-qc**：视频质检硬闸——真实视频查帧差/钩子/死屏，
+  图解视频低动态只警告、死屏硬拦。改编自
+  bianhai-111/ai-video-workflow-v2 的 04 质检模块（MIT，
+  上游署名与许可证保留在 `video-qc/` 内）。
+
+## 使用
+
+```bash
+git clone https://github.com/TCMrFu/eleven-tools.git
+python3 eleven-tools/douyin-collector/collect.py --help
+python3 eleven-tools/terminal-recorder/record_demo.py --help
+python3 eleven-tools/video-qc/run_qc.py --help
+```
+
+配套技能在
+[eleven-skills](https://github.com/TCMrFu/eleven-skills)。
+
+MIT License（video-qc 见其目录内上游 MIT）。
